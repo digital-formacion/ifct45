@@ -1,0 +1,18 @@
+Return-Path: <avisos@drag0-banca.example>
+X-Original-To: iker@drago.test
+Delivered-To: iker@drago.test
+Received: from [127.0.0.1] (unknown [127.0.0.1])
+	by mail.drago.test (Postfix) with ESMTP id D2E9EE7113
+	for <iker@drago.test>; Sun,  6 Dec 2026 12:50:38 +0000 (WET)
+From: Banco Drago <avisos@drag0-banca.example>
+Reply-To: soporte@cuentas-verificar.example
+To: iker@drago.test
+Subject: URGENTE: su cuenta =?utf-8?q?ser=C3=A1?= bloqueada hoy
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+Message-Id: <20261206125038.D2E9EE7113@mail.drago.test>
+Date: Sun,  6 Dec 2026 12:50:38 +0000 (WET)
+
+Confirme sus datos en las próximas 24 horas:
+https://drago.test.cuentas-verificar.example/acceso

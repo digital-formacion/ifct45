@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Novedades de El Drago</title>
+    <link>http://localhost:8045/</link>
+    <description>Papelería de barrio</description>
+    <language>es-es</language>
+    <item>
+      <title>Concurso de postales</title>
+      <link>http://localhost:8045/novedades.html#n8</link>
+      <description>Participa en el concurso de postales navideñas del barrio hasta el 20 de diciembre.</description>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <guid>novedades.html#n8</guid>
+    </item>
+    <item>
+      <title>Recogida de pedidos</title>
+      <link>http://localhost:8045/novedades.html#n7</link>
+      <description>Haz tu pedido por correo electrónico y recógelo en tienda en 24 horas.</description>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
+      <guid>novedades.html#n7</guid>
+    </item>
+    <item>
+      <title>Tarjetas regalo</title>
+      <link>http://localhost:8045/novedades.html#n6</link>
+      <description>Las tarjetas regalo se pueden usar en tienda y en los pedidos por correo.</description>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
+      <guid>novedades.html#n6</guid>
+    </item>
+    <item>
+      <title>Horario de diciembre</title>
+      <link>http://localhost:8045/novedades.html#n5</link>
+      <description>En diciembre abrimos también los domingos por la mañana.</description>
+      <pubDate>Mon, 02 Nov 2026 09:00:00 +0000</pubDate>
+      <guid>novedades.html#n5</guid>
+    </item>
+    <item>
+      <title>Agendas 2027</title>
+      <link>http://localhost:8045/novedades.html#n4</link>
+      <description>Han llegado las agendas y los calendarios de 2027.</description>
+      <pubDate>Tue, 20 Oct 2026 09:00:00 +0000</pubDate>
+      <guid>novedades.html#n4</guid>
+    </item>
+    <item>
+      <title>Servicio de encuadernación</title>
+      <link>http://localhost:8045/novedades.html#n3</link>
+      <description>Encuadernamos tus trabajos en espiral o con tapa dura en el día.</description>
+      <pubDate>Mon, 05 Oct 2026 09:00:00 +0000</pubDate>
+      <guid>novedades.html#n3</guid>
+    </item>
+    <item>
+      <title>Taller de acuarela</title>
+      <link>http://localhost:8045/novedades.html#n2</link>
+      <description>Taller de iniciación a la acuarela los sábados de octubre, con el material incluido.</description>
+      <pubDate>Tue, 15 Sep 2026 09:00:00 +0000</pubDate>
+      <guid>novedades.html#n2</guid>
+    </item>
+    <item>
+      <title>Vuelta al cole</title>
+      <link>http://localhost:8045/novedades.html#n1</link>
+      <description>Ya tienes en tienda las listas de material de los colegios del barrio. Te preparamos el pedido completo.</description>
+      <pubDate>Tue, 01 Sep 2026 09:00:00 +0000</pubDate>
+      <guid>novedades.html#n1</guid>
+    </item>
+  </channel>
+</rss>
